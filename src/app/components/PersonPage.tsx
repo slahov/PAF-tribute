@@ -404,7 +404,7 @@ export function PersonPage() {
               color: isDark ? "#FAF7F2" : "#1A1A1A",
             }}
           >
-            PAF Radio • Promocie 2025
+            PAF Radio • Absolventi 2026
           </p>
         </footer>
       </div>
