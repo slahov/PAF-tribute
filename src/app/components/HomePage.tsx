@@ -37,7 +37,7 @@ export function HomePage() {
       </button>
 
       <div className="max-w-4xl mx-auto px-4 py-16">
-        <div className="text-center mb-16">
+        <div className="text-center mb-12 mt-8">
           <h1
             className="mb-4"
             style={{
@@ -49,14 +49,14 @@ export function HomePage() {
           >
             PAF Radio
           </h1>
-          <p
-            className="text-xl opacity-80"
-            style={{
-              color: isDark ? "#FAF7F2" : "#1A1A1A",
-            }}
-          >
-            Promocie 2025
-          </p>
+          {/*<p*/}
+          {/*  className="text-xl opacity-80"*/}
+          {/*  style={{*/}
+          {/*    color: isDark ? "#FAF7F2" : "#1A1A1A",*/}
+          {/*  }}*/}
+          {/*>*/}
+          {/*  Promocie 2025*/}
+          {/*</p>*/}
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
