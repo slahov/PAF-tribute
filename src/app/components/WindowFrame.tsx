@@ -36,12 +36,11 @@ export function WindowFrame({ personSlug, futureImage, isDark, className = "" }:
                 </div>
 
                 {/* Image */}
-                <div className="aspect-video bg-current bg-opacity-5 flex-shrink-0"
-                     style={{ height: 'min(70vh, 950px)' }}>
+                <div className="bg-current bg-opacity-5 flex-shrink-0 md:h-[min(70vh,950px)]">
                     <img
                         src={futureImage}
                         alt="Future vision"
-                        className="w-full h-full object-cover object-center block"
+                        className="block w-full h-auto md:h-full md:object-cover md:object-center"
                     />
                 </div>
             </div>
