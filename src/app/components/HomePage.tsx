@@ -1,6 +1,6 @@
 import { Link } from "react-router";
-import { useState, useEffect } from "react";
 import { Sun, Moon } from "lucide-react";
+import { usePersistentTheme } from "../utils/theme";
 
 const people = [
   { id: 1, name: "Simona Peložatová", slug: "sima", accentColor: "#E8714A" },
@@ -12,15 +12,7 @@ const people = [
 ];
 
 export function HomePage() {
-  const [isDark, setIsDark] = useState(false);
-
-  useEffect(() => {
-    if (isDark) {
-      document.documentElement.classList.add("dark");
-    } else {
-      document.documentElement.classList.remove("dark");
-    }
-  }, [isDark]);
+  const [isDark, setIsDark] = usePersistentTheme();
 
   return (
     <div

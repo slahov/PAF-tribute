@@ -14,6 +14,7 @@ import {
   CassetteIcon,
   SpeechBubbleIcon,
 } from "./Decorations";
+import { usePersistentTheme } from "../utils/theme";
 
 interface Person {
   id: number;
@@ -143,19 +144,11 @@ const people: Person[] = [
 
 export function PersonPage() {
   const { slug } = useParams();
-  const [isDark, setIsDark] = useState(false);
+  const [isDark, setIsDark] = usePersistentTheme();
   const [currentPlayingId, setCurrentPlayingId] = useState<string | null>(null);
 
   // @ts-ignore
   const person = people.find((p) => p.slug === slug);
-
-  useEffect(() => {
-    if (isDark) {
-      document.documentElement.classList.add("dark");
-    } else {
-      document.documentElement.classList.remove("dark");
-    }
-  }, [isDark]);
 
   // Reset audio when slug changes
   useEffect(() => {
