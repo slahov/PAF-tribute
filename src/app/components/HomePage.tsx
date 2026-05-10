@@ -47,7 +47,7 @@ export function HomePage() {
               color: isDark ? "#FAF7F2" : "#1A1A1A",
             }}
           >
-            PAF Radio
+            RÁDIO PAF
           </h1>
           <p
             className="text-xl opacity-80"

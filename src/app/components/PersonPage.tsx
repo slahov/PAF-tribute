@@ -39,8 +39,8 @@ const people: Person[] = [
     slug: "sima",
     accentColor: "#E8714A",
     accentColorSecondary: "#F5C842",
-    audio1Title: "Moja cesta PAFkom",
-    audio2Title: "Pozdravy od kolegov",
+    audio1Title: "PaFkovské zážitky",
+    audio2Title: "Teplé slová od kolegov",
     profilePhoto:
         "/sima/images/avatar.webp",
     futureImage:
@@ -93,7 +93,7 @@ const people: Person[] = [
     slug: "tomas",
     accentColor: "#6EA8C8",
     accentColorSecondary: "#E8714A",
-    audio1Title: "Päť rokov v PAF Rádiu",
+    audio1Title: "Päť rokov v PaF Rádiu",
     audio2Title: "Rozlúčkové pozdravy",
     profilePhoto:
         "/tomas/images/avatar.webp",
@@ -340,7 +340,7 @@ export function PersonPage() {
                 color: isDark ? "#FAF7F2" : "#1A1A1A",
               }}
             >
-              Tvoja cesta PAFkom
+              Tvoja cesta PaFkom
             </h3>
             <CassetteIcon color={person.accentColor} />
           </div>
@@ -404,7 +404,7 @@ export function PersonPage() {
               color: isDark ? "#FAF7F2" : "#1A1A1A",
             }}
           >
-            PAF Radio • Absolventi 2026
+            Radio PaF • Absolventi 2026
           </p>
         </footer>
       </div>
